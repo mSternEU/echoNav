@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct echoNavApp: App {
+struct iPadNavigationApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
